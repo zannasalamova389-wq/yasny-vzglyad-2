@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 100);
     }
 
-    // 3. Автокопирование ника
+    // 3. Автокопирование ника (при клике на текст)
     const copyNick = document.getElementById('copy-nick');
     if (copyNick) {
         copyNick.addEventListener('click', () => {
@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 7. Отправка формы и всплывающее окно
+    // 7. Отправка формы и модальное окно
     const contactForm = document.getElementById('contact-form');
     const customModal = document.getElementById('custom-modal');
     const closeModalBtn = document.getElementById('close-modal');
@@ -99,9 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (contactForm) {
         contactForm.addEventListener('submit', async (e) => {
             e.preventDefault(); 
-            
             const formData = new FormData(contactForm);
-            
             const response = await fetch(contactForm.action, {
                 method: 'POST',
                 body: formData,
@@ -127,6 +125,53 @@ document.addEventListener('DOMContentLoaded', () => {
         customModal.addEventListener('click', (e) => {
             if (e.target === customModal) {
                 customModal.classList.remove('show');
+            }
+        });
+    }
+
+    // 8. Плавающая кнопка копирования ника
+    const floatCopyBtn = document.getElementById('floating-copy-btn');
+    if (floatCopyBtn) {
+        floatCopyBtn.addEventListener('click', () => {
+            navigator.clipboard.writeText('@Zhanetka777').then(() => {
+                alert('Ник @Zhanetka777 скопирован! Откройте приложение Telegram и вставьте его в поиск.');
+            }).catch(err => {
+                alert('Ошибка копирования. Ваш ник: @Zhanetka777');
+            });
+        });
+    }
+
+    // 9. СЕКРЕТНЫЙ ЛОГОТИП (7 КЛИКОВ)
+    const secretLogo = document.getElementById('secret-logo');
+    const secretMessage = document.getElementById('secret-message');
+    const closeSecretBtn = document.getElementById('close-secret');
+    let clickCount = 0;
+    let clickTimer;
+
+    if (secretLogo && secretMessage) {
+        secretLogo.addEventListener('click', (e) => {
+            clickCount++;
+
+            clearTimeout(clickTimer);
+            clickTimer = setTimeout(() => {
+                clickCount = 0;
+            }, 3000);
+
+            if (clickCount === 7) {
+                secretMessage.classList.add('active');
+                clickCount = 0;
+            }
+        });
+
+        if (closeSecretBtn) {
+            closeSecretBtn.addEventListener('click', () => {
+                secretMessage.classList.remove('active');
+            });
+        }
+
+        secretMessage.addEventListener('click', (e) => {
+            if (e.target === secretMessage) {
+                secretMessage.classList.remove('active');
             }
         });
     }

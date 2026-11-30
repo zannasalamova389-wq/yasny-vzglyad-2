@@ -6,6 +6,9 @@
     <title>Ясный взгляд | Иоанна</title>
     <meta name="description" content="Гадание на игральных и цыганских картах, рунах. Дар передан от прапрабабушки. Честный разговор и помощь в сложных ситуациях.">
     
+    <!-- Иконка сайта (Золотая звезда) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23c29b62'>✦</text></svg>">
+
     <!-- Шрифты Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +22,8 @@
     <header class="hero">
         <div class="hero-content">
             <div class="ornament">✦ ✦ ✦</div>
-            <h1>Иоанна</h1>
+            <!-- Секретный логотип (7 кликов) -->
+            <h1 id="secret-logo" style="cursor: pointer;">Иоанна</h1>
             <p class="subtitle">Ясный взгляд</p>
             <p class="description">
                 Не страшилки, а честный разговор.<br>
@@ -29,7 +33,7 @@
         </div>
     </header>
 
-    <!-- Блок с вашей картинкой карт -->
+    <!-- Блок с картинкой карт -->
     <section class="image-banner">
         <div class="container">
             <img src="cards.jpg" alt="Гадание на картах со свечами" class="floating-img">
@@ -94,7 +98,7 @@
         </div>
     </section>
 
-    <!-- Запросы клиентов (вместо отзывов) -->
+    <!-- Запросы клиентов -->
     <section class="reviews">
         <div class="container">
             <h2 class="section-title">С какими запросами ко мне приходят</h2>
@@ -141,7 +145,7 @@
         </div>
     </section>
 
-    <!-- FAQ (Частые вопросы) -->
+    <!-- FAQ -->
     <section class="faq">
         <div class="container">
             <h2 class="section-title">Частые вопросы</h2>
@@ -162,7 +166,7 @@
             <h2 class="section-title">Напишите мне</h2>
             <p class="footer-text">Задайте свой вопрос или запишитесь на расклад. Конфиденциальность гарантирую.</p>
             
-            <!-- ОБНОВЛЕННАЯ ФОРМА (с русскими названиями полей) -->
+            <!-- ФОРМА (русские поля) -->
             <form id="contact-form" action="https://formspree.io/f/mljbdaeb" method="POST" class="contact-form">
                 <input type="text" name="Имя" placeholder="Ваше имя" required>
                 <input type="email" name="Почта для ответа" placeholder="Ваш Email (для ответа)" required>
@@ -180,19 +184,19 @@
 
             <div class="divider">Или напишите напрямую:</div>
             
+            <!-- Кнопка копирования (защита от блокировок) -->
             <div class="contact-buttons">
-                <a href="https://telegram.me/@Zhanetka777" class="btn-contact tg" target="_blank">Telegram</a>
-                
+                <button onclick="navigator.clipboard.writeText('@Zhanetka777'); alert('Ник @Zhanetka777 скопирован! Откройте приложение Telegram и вставьте его в поиск.');" class="btn-contact tg" style="border: none; cursor: pointer; width: 100%; max-width: 300px;">Скопировать ник в Telegram</button>
             </div>
 
             <p style="margin-top: 20px; font-size: 0.9rem; color: #a8a5a0; text-align: center;">
-                Если кнопка не открывается, скопируйте мой ник в Telegram: <br>
+                Мой ник в Telegram: <br>
                 <span id="copy-nick" style="color: #c29b62; font-weight: bold; font-size: 1.1rem; cursor: pointer; text-decoration: underline; display: inline-block; margin-top: 5px;">
                     @Zhanetka777
                 </span>
             </p>
             
-            <!-- ОБНОВЛЕННЫЙ ДИСКЛЕЙМЕР -->
+            <!-- ДИСКЛЕЙМЕР -->
             <div class="legal-disclaimer">
                 <p><strong>Важное уведомление (18+):</strong> Сайт и предоставляемые услуги предназначены для лиц старше 18 лет.</p>
                 <p><strong>Характер услуг:</strong> Вы принимаете решения самостоятельно, и ответственность за них лежит на вас. Моя работа заключается исключительно в раскладывании карт (или рун) и разъяснении их значений.</p>
@@ -203,7 +207,7 @@
         </div>
     </footer>
 
-    <!-- КРАСИВОЕ ВСПЛЫВАЮЩЕЕ ОКНО -->
+    <!-- ВСПЛЫВАЮЩЕЕ ОКНО УСПЕШНОЙ ОТПРАВКИ -->
     <div id="custom-modal" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-ornament">✦</div>
@@ -212,6 +216,22 @@
             <button id="close-modal" class="btn">Хорошо</button>
         </div>
     </div>
+
+    <!-- СЕКРЕТНОЕ ОКНО ЗАЩИТЫ АВТОРСКИХ ПРАВ -->
+    <div id="secret-message" class="secret-modal">
+        <div class="secret-modal-content">
+            <h3>Защита авторских прав</h3>
+            <p>Проект Жанны Шаламовой.<br>Если вы видите это не у Жанны, значит, сайт украден.</p>
+            <button id="close-secret">Закрыть</button>
+        </div>
+    </div>
+
+    <!-- Плавающая кнопка Telegram (копирует ник) -->
+    <button id="floating-copy-btn" class="floating-btn" title="Скопировать ник в Telegram">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+            <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.94z"/>
+        </svg>
+    </button>
 
     <script src="script.js"></script>
 </body>
