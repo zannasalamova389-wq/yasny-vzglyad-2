@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 100);
     }
 
-    // 3. Автокопирование ника (при клике на текст)
+    // 3. Автокопирование ника
     const copyNick = document.getElementById('copy-nick');
     if (copyNick) {
         copyNick.addEventListener('click', () => {
@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 4. Калькулятор
+    // 4. Калькулятор (только для главной)
     const checkboxes = document.querySelectorAll('.calc-checkbox');
     const totalPriceEl = document.getElementById('total-price');
     if (checkboxes.length > 0 && totalPriceEl) {
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 5. Карта дня
+    // 5. Карта дня (только для главной)
     const drawBtn = document.getElementById('draw-card-btn');
     const cardResult = document.getElementById('card-result');
     const cards = [
@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 6. FAQ
+    // 6. FAQ (только для главной)
     const faqQuestions = document.querySelectorAll('.faq-question');
     faqQuestions.forEach(question => {
         question.addEventListener('click', () => {
@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 7. Отправка формы и модальное окно
+    // 7. Отправка формы и модальное окно (только для главной)
     const contactForm = document.getElementById('contact-form');
     const customModal = document.getElementById('custom-modal');
     const closeModalBtn = document.getElementById('close-modal');
@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 8. Плавающая кнопка копирования ника
+    // 8. Плавающая кнопка копирования ника (только для главной)
     const floatCopyBtn = document.getElementById('floating-copy-btn');
     if (floatCopyBtn) {
         floatCopyBtn.addEventListener('click', () => {
@@ -141,7 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 9. СЕКРЕТНЫЙ ЛОГОТИП (7 КЛИКОВ)
+    // 9. СЕКРЕТНЫЙ ЛОГОТИП (7 КЛИКОВ) - РАБОТАЕТ НА ВСЕХ СТРАНИЦАХ
     const secretLogo = document.getElementById('secret-logo');
     const secretMessage = document.getElementById('secret-message');
     const closeSecretBtn = document.getElementById('close-secret');
@@ -150,29 +150,38 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (secretLogo && secretMessage) {
         secretLogo.addEventListener('click', (e) => {
+            // Блокируем переход по ссылке, чтобы успеть посчитать клики
+            e.preventDefault(); 
             clickCount++;
 
             clearTimeout(clickTimer);
             clickTimer = setTimeout(() => {
+                // Если кликнули 1 раз и это ссылка, переходим
+                if (clickCount === 1 && secretLogo.tagName === 'A') {
+                    window.location.href = secretLogo.getAttribute('href');
+                }
                 clickCount = 0;
-            }, 3000);
+            }, 500); // Ждем полсекунды
 
             if (clickCount === 7) {
                 secretMessage.classList.add('active');
                 clickCount = 0;
+                clearTimeout(clickTimer);
             }
         });
 
         if (closeSecretBtn) {
-            closeSecretBtn.addEventListener('click', () => {
-                secretMessage.classList.remove('active');
-            });
+            closeSecretBtn.addEventListener('click', () => secretMessage.classList.remove('active'));
         }
-
         secretMessage.addEventListener('click', (e) => {
-            if (e.target === secretMessage) {
-                secretMessage.classList.remove('active');
-            }
+            if (e.target === secretMessage) secretMessage.classList.remove('active');
         });
     }
+    
+    // 10. Логика теста (только для quiz.html)
+    window.showResult = function(type) {
+        document.querySelectorAll('.result-text').forEach(el => el.style.display = 'none');
+        document.getElementById('result-' + type).style.display = 'block';
+        document.getElementById('quiz-cta').style.display = 'inline-block';
+    };
 });

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мини-тест | Иоанна</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;600;700&family=Forum&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo" id="secret-logo">Иоанна</a>
+            <div class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="cases.html">Кейсы</a>
+                <a href="quiz.html">Карта дня</a>
+                <a href="session.html">Как проходит</a>
+                <a href="blog.html">Блог</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container page-content">
+        <h1 class="page-title">Что вас сейчас тревожит?</h1>
+        <p style="color: #a8a5a0; margin-bottom: 30px; text-align: center;">Выберите ситуацию и получите совет.</p>
+        
+        <div class="quiz-box">
+            <button class="quiz-btn" onclick="showResult('love')">Отношения и любовь</button>
+            <button class="quiz-btn" onclick="showResult('work')">Работа и финансы</button>
+            <button class="quiz-btn" onclick="showResult('self')">Внутреннее состояние</button>
+
+            <div id="result-love" class="result-text"><strong>Совет:</strong> Вы слишком много додумываете за другого человека. Отпустите контроль. Встреча, которая изменит всё, уже близко.</div>
+            <div id="result-work" class="result-text"><strong>Совет:</strong> Период затишья перед бурей. Не делайте резких движений. Скоро появится возможность, приносящая стабильность.</div>
+            <div id="result-self" class="result-text"><strong>Совет:</strong> Вам нужно больше времени в тишине. Интуиция на пике, но вы заглушаете ее чужими советами. Доверьтесь себе.</div>
+            
+            <a href="index.html#contact" class="btn" style="margin-top: 30px; display: none;" id="quiz-cta">Записаться на расклад</a>
+        </div>
+    </div>
+
+    <div id="secret-message" class="secret-modal">
+        <div class="secret-modal-content">
+            <h3>Защита прав</h3>
+            <p>Проект Жанны Шаламовой.<br>Если вы видите это не у Жанны, сайт украден.</p>
+            <button id="close-secret">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
