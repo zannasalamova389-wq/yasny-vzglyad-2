@@ -4,47 +4,83 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Как проходит сессия | Иоанна</title>
+    
+    <!-- Шрифты -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;600;700&family=Forum&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Стили -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- Верхнее меню -->
     <nav class="top-nav">
         <div class="container nav-container">
             <a href="index.html" class="nav-logo" id="secret-logo">Иоанна</a>
             <div class="nav-links">
                 <a href="index.html">Главная</a>
                 <a href="cases.html">Кейсы</a>
-                <a href="quiz.html">Карта дня</a>
+                <a href="quiz.html">Тест</a>
                 <a href="session.html">Как проходит</a>
                 <a href="blog.html">Блог</a>
             </div>
         </div>
     </nav>
 
+    <!-- Контент страницы -->
     <div class="container page-content">
         <h1 class="page-title">Как проходит сессия</h1>
-        <p style="text-align: center; color: #a8a5a0; margin-bottom: 40px;">Я знаю, что бывает страшно идти в первый раз. Давайте разберемся.</p>
+        <p style="text-align: center; color: #a8a5a0; margin-bottom: 40px;">Я знаю, что бывает страшно идти в первый раз. Давайте разберемся, как всё устроено.</p>
         
-        <div class="step-block"><div class="step-num">1</div><div class="step-text"><h3>Ваш запрос</h3><p>Вы пишете мне в Telegram или оставляете заявку. Кратко описываете ситуацию.</p></div></div>
-        <div class="step-block"><div class="step-num">2</div><div class="step-text"><h3>Согласование и оплата</h3><p>Мы выбираем формат (текст, аудио или видео) и время. Вы вносите предоплату.</p></div></div>
-        <div class="step-block"><div class="step-num">3</div><div class="step-text"><h3>Расклад</h3><p>Я раскладываю карты и записываю подробный ответ. Мы обсуждаем детали.</p></div></div>
-        <div class="step-block"><div class="step-num">4</div><div class="step-text"><h3>Итог</h3><p>Вы получаете четкую картину и варианты действий. Решение принимаете вы.</p></div></div>
+        <div class="step-block">
+            <div class="step-num">1</div>
+            <div class="step-text">
+                <h3>Ваш запрос</h3>
+                <p>Вы пишете мне в Telegram или оставляете заявку на сайте. Кратко описываете ситуацию и задаете вопрос. Важно: я не смотрю на здоровье и не предсказываю смерть.</p>
+            </div>
+        </div>
+        
+        <div class="step-block">
+            <div class="step-num">2</div>
+            <div class="step-text">
+                <h3>Согласование и оплата</h3>
+                <p>Мы выбираем формат (текст, аудио или видео-созвон) и время. Вы вносите предоплату. Это гарантирует, что я выделю время именно для вас.</p>
+            </div>
+        </div>
+        
+        <div class="step-block">
+            <div class="step-num">3</div>
+            <div class="step-text">
+                <h3>Расклад</h3>
+                <p>Я раскладываю карты (или руны) и записываю для вас подробный ответ. Если это онлайн-созвон, мы обсуждаем детали в реальном времени.</p>
+            </div>
+        </div>
+        
+        <div class="step-block">
+            <div class="step-num">4</div>
+            <div class="step-text">
+                <h3>Итог</h3>
+                <p>Вы получаете не просто «предсказание», а четкую картину происходящего и варианты, как действовать дальше. Решение всегда принимаете вы.</p>
+            </div>
+        </div>
         
         <div style="text-align: center; margin-top: 40px;">
             <a href="index.html#contact" class="btn">Оставить заявку</a>
         </div>
     </div>
 
+    <!-- Секретное окно -->
     <div id="secret-message" class="secret-modal">
         <div class="secret-modal-content">
-            <h3>Защита прав</h3>
-            <p>Проект Жанны Шаламовой.<br>Если вы видите это не у Жанны, сайт украден.</p>
+            <h3>Защита авторских прав</h3>
+            <p>Проект Жанны Шаламовой.<br>Если вы видите это не у Жанны, значит, сайт украден.</p>
             <button id="close-secret">Закрыть</button>
         </div>
     </div>
 
+    <!-- Скрипт -->
     <script src="script.js"></script>
 </body>
 </html>

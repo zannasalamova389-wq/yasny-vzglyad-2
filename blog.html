@@ -4,43 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Блог | Иоанна</title>
+    
+    <!-- Шрифты -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;600;700&family=Forum&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Стили -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- Верхнее меню -->
     <nav class="top-nav">
         <div class="container nav-container">
             <a href="index.html" class="nav-logo" id="secret-logo">Иоанна</a>
             <div class="nav-links">
                 <a href="index.html">Главная</a>
                 <a href="cases.html">Кейсы</a>
-                <a href="quiz.html">Карта дня</a>
+                <a href="quiz.html">Тест</a>
                 <a href="session.html">Как проходит</a>
                 <a href="blog.html">Блог</a>
             </div>
         </div>
     </nav>
 
+    <!-- Контент страницы -->
     <div class="container page-content">
         <h1 class="page-title">Блог и размышления</h1>
         
         <div class="blog-grid">
-            <div class="blog-card"><h3>Как перестать бояться гаданий?</h3><p>Многие боятся услышать плохое. Почему карты — это инструмент, а не приговор...</p><a href="#">Читать далее →</a></div>
-            <div class="blog-card"><h3>Что делать, если карты показывают ссору?</h3><p>Карты показывают вероятности. Если вы знаете о возможной ссоре, вы можете ее предотвратить...</p><a href="#">Читать далее →</a></div>
-            <div class="blog-card"><h3>5 признаков, что вам нужен отдых</h3><p>Иногда мы ищем ответы в картах, когда нашему организму нужен просто сон...</p><a href="#">Читать далее →</a></div>
+            <div class="blog-card">
+                <h3>Как перестать бояться гаданий?</h3>
+                <p>Многие боятся услышать плохое. Я рассказываю, почему карты — это не приговор, а инструмент для понимания ситуации...</p>
+                <a href="#">Читать далее →</a>
+            </div>
+            
+            <div class="blog-card">
+                <h3>Что делать, если карты показывают ссору?</h3>
+                <p>Карты показывают вероятности. Если вы знаете о возможной ссоре, вы можете ее предотвратить. Разбираем на примере...</p>
+                <a href="#">Читать далее →</a>
+            </div>
+
+            <div class="blog-card">
+                <h3>5 признаков, что вам нужен отдых, а не гадание</h3>
+                <p>Иногда мы ищем ответы в картах, когда на самом деле нашему организму и психике нужен просто хороший сон и тишина...</p>
+                <a href="#">Читать далее →</a>
+            </div>
         </div>
     </div>
 
+    <!-- Секретное окно -->
     <div id="secret-message" class="secret-modal">
         <div class="secret-modal-content">
-            <h3>Защита прав</h3>
-            <p>Проект Жанны Шаламовой.<br>Если вы видите это не у Жанны, сайт украден.</p>
+            <h3>Защита авторских прав</h3>
+            <p>Проект Жанны Шаламовой.<br>Если вы видите это не у Жанны, значит, сайт украден.</p>
             <button id="close-secret">Закрыть</button>
         </div>
     </div>
 
+    <!-- Скрипт -->
     <script src="script.js"></script>
 </body>
 </html>
