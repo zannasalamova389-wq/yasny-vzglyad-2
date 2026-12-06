@@ -5,12 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Мини-тест | Иоанна</title>
     
-    <!-- Шрифты -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;600;700&family=Forum&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
     
-    <!-- Стили -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -32,28 +30,44 @@
     <!-- Контент страницы -->
     <div class="container page-content">
         <h1 class="page-title">Что вас сейчас тревожит?</h1>
-        <p style="text-align: center; color: #a8a5a0; margin-bottom: 40px;">Выберите ситуацию, которая ближе всего, и получите совет от карт.</p>
+        <p style="text-align: center; color: #a8a5a0; margin-bottom: 40px;">Ответьте на 3 вопроса, и я подскажу, на что карты советуют обратить внимание.</p>
         
-        <div class="quiz-box">
-            <button class="quiz-btn" onclick="showResult('love')">Отношения и любовь</button>
-            <button class="quiz-btn" onclick="showResult('work')">Работа и финансы</button>
-            <button class="quiz-btn" onclick="showResult('self')">Внутреннее состояние</button>
+        <div class="quiz-container" id="quiz">
+            <!-- Вопрос 1 -->
+            <div class="quiz-step active" id="step1">
+                <h3>1. Какая сфера жизни беспокоит вас больше всего?</h3>
+                <button class="quiz-btn" onclick="nextStep(2, 'love')">Отношения и любовь</button>
+                <button class="quiz-btn" onclick="nextStep(2, 'work')">Работа и финансы</button>
+                <button class="quiz-btn" onclick="nextStep(2, 'self')">Внутреннее состояние</button>
+            </div>
 
-            <div id="result-love" class="result-text">
-                <strong>Ваш совет:</strong> Карты говорят, что вы слишком много додумываете за другого человека. Пора отпустить контроль и позволить событиям идти своим чередом. Встреча, которая изменит всё, уже близко.
+            <!-- Вопрос 2 -->
+            <div class="quiz-step" id="step2" style="display: none;">
+                <h3>2. Что вы чувствуете чаще всего?</h3>
+                <button class="quiz-btn" onclick="nextStep(3, 'anxiety')">Тревогу и неопределенность</button>
+                <button class="quiz-btn" onclick="nextStep(3, 'anger')">Усталость и раздражение</button>
+                <button class="quiz-btn" onclick="nextStep(3, 'empty')">Пустоту и апатию</button>
             </div>
-            <div id="result-work" class="result-text">
-                <strong>Ваш совет:</strong> Сейчас период затишья перед бурей. Не делайте резких движений, собирайте ресурсы. Скоро появится возможность, которая принесет стабильность, но для этого нужно проявить терпение.
+
+            <!-- Вопрос 3 -->
+            <div class="quiz-step" id="step3" style="display: none;">
+                <h3>3. Чего вы хотите на самом деле?</h3>
+                <button class="quiz-btn" onclick="finishQuiz()">Понять, что делать дальше</button>
+                <button class="quiz-btn" onclick="finishQuiz()">Услышать, что всё будет хорошо</button>
+                <button class="quiz-btn" onclick="finishQuiz()">Найти скрытую причину проблемы</button>
             </div>
-            <div id="result-self" class="result-text">
-                <strong>Ваш совет:</strong> Вам нужно больше времени проводить в тишине. Ваша интуиция сейчас на пике, но вы заглушаете ее чужими советами. Доверьтесь себе — вы уже знаете правильный ответ.
+
+            <!-- Результат -->
+            <div id="quiz-result" class="quiz-result" style="display: none;">
+                <div class="modal-ornament" style="font-size: 3rem; color: #c29b62;">✦</div>
+                <h3>Ваш совет от карт:</h3>
+                <p id="result-text">...</p>
+                <a href="index.html#contact" class="btn" style="margin-top: 20px;">Записаться на полный расклад</a>
             </div>
-            
-            <a href="index.html#contact" class="btn" style="margin-top: 30px; display: none;" id="quiz-cta">Записаться на полный расклад</a>
         </div>
     </div>
 
-    <!-- Секретное окно -->
+    <!-- Секретное окно защиты -->
     <div id="secret-message" class="secret-modal">
         <div class="secret-modal-content">
             <h3>Защита авторских прав</h3>
@@ -62,7 +76,6 @@
         </div>
     </div>
 
-    <!-- Скрипт -->
     <script src="script.js"></script>
 </body>
 </html>

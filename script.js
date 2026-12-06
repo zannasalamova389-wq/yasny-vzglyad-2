@@ -185,3 +185,39 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('quiz-cta').style.display = 'inline-block';
     };
 });
+/* ================= ЛОГИКА ДЛЯ ТЕСТА (quiz.html) ================= */
+// Используем window, чтобы функция была доступна из HTML-кнопок
+window.userChoice = '';
+
+window.nextStep = function(step, choice) {
+    // Сохраняем выбор на первом шаге
+    if (step === 2) window.userChoice = choice;
+
+    // Скрываем все шаги
+    document.querySelectorAll('.quiz-step').forEach(el => el.style.display = 'none');
+    // Показываем нужный шаг
+    const targetStep = document.getElementById('step' + step);
+    if (targetStep) targetStep.style.display = 'block';
+};
+
+window.finishQuiz = function() {
+    // Скрываем шаги
+    document.querySelectorAll('.quiz-step').forEach(el => el.style.display = 'none');
+    
+    // Показываем результат
+    const resultDiv = document.getElementById('quiz-result');
+    const resultText = document.getElementById('result-text');
+    
+    if (resultDiv && resultText) {
+        // Формируем текст в зависимости от первого выбора
+        if (window.userChoice === 'love') {
+            resultText.innerHTML = "Карты говорят, что в отношениях вы слишком много додумываете за другого человека. Пора отпустить контроль. Встреча, которая изменит всё, уже близко.";
+        } else if (window.userChoice === 'work') {
+            resultText.innerHTML = "Сейчас период затишья перед бурей. Не делайте резких движений, собирайте ресурсы. Скоро появится возможность, которая принесет стабильность.";
+        } else {
+            resultText.innerHTML = "Вам нужно больше времени проводить в тишине. Ваша интуиция сейчас на пике, но вы заглушаете ее чужими советами. Доверьтесь себе.";
+        }
+
+        resultDiv.style.display = 'block';
+    }
+};
