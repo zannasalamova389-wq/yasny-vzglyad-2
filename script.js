@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 4. Калькулятор (только для главной)
+    // 4. Калькулятор
     const checkboxes = document.querySelectorAll('.calc-checkbox');
     const totalPriceEl = document.getElementById('total-price');
     if (checkboxes.length > 0 && totalPriceEl) {
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 5. Карта дня (только для главной)
+    // 5. Карта дня
     const drawBtn = document.getElementById('draw-card-btn');
     const cardResult = document.getElementById('card-result');
     const cards = [
@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 6. FAQ (только для главной)
+    // 6. FAQ Аккордеон
     const faqQuestions = document.querySelectorAll('.faq-question');
     faqQuestions.forEach(question => {
         question.addEventListener('click', () => {
@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 7. Отправка формы и модальное окно (только для главной)
+    // 7. Отправка формы и модальное окно
     const contactForm = document.getElementById('contact-form');
     const customModal = document.getElementById('custom-modal');
     const closeModalBtn = document.getElementById('close-modal');
@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 8. Плавающая кнопка копирования ника (только для главной)
+    // 8. Плавающая кнопка копирования ника
     const floatCopyBtn = document.getElementById('floating-copy-btn');
     if (floatCopyBtn) {
         floatCopyBtn.addEventListener('click', () => {
@@ -150,18 +150,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (secretLogo && secretMessage) {
         secretLogo.addEventListener('click', (e) => {
-            // Блокируем переход по ссылке, чтобы успеть посчитать клики
-            e.preventDefault(); 
+            if (secretLogo.tagName === 'A') {
+                e.preventDefault(); 
+            }
             clickCount++;
 
             clearTimeout(clickTimer);
             clickTimer = setTimeout(() => {
-                // Если кликнули 1 раз и это ссылка, переходим
                 if (clickCount === 1 && secretLogo.tagName === 'A') {
                     window.location.href = secretLogo.getAttribute('href');
                 }
                 clickCount = 0;
-            }, 500); // Ждем полсекунды
+            }, 500);
 
             if (clickCount === 7) {
                 secretMessage.classList.add('active');
@@ -178,46 +178,10 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
     
-    // 10. Логика теста (только для quiz.html)
+    // 10. Логика теста (для quiz.html)
     window.showResult = function(type) {
         document.querySelectorAll('.result-text').forEach(el => el.style.display = 'none');
         document.getElementById('result-' + type).style.display = 'block';
         document.getElementById('quiz-cta').style.display = 'inline-block';
     };
 });
-/* ================= ЛОГИКА ДЛЯ ТЕСТА (quiz.html) ================= */
-// Используем window, чтобы функция была доступна из HTML-кнопок
-window.userChoice = '';
-
-window.nextStep = function(step, choice) {
-    // Сохраняем выбор на первом шаге
-    if (step === 2) window.userChoice = choice;
-
-    // Скрываем все шаги
-    document.querySelectorAll('.quiz-step').forEach(el => el.style.display = 'none');
-    // Показываем нужный шаг
-    const targetStep = document.getElementById('step' + step);
-    if (targetStep) targetStep.style.display = 'block';
-};
-
-window.finishQuiz = function() {
-    // Скрываем шаги
-    document.querySelectorAll('.quiz-step').forEach(el => el.style.display = 'none');
-    
-    // Показываем результат
-    const resultDiv = document.getElementById('quiz-result');
-    const resultText = document.getElementById('result-text');
-    
-    if (resultDiv && resultText) {
-        // Формируем текст в зависимости от первого выбора
-        if (window.userChoice === 'love') {
-            resultText.innerHTML = "Карты говорят, что в отношениях вы слишком много додумываете за другого человека. Пора отпустить контроль. Встреча, которая изменит всё, уже близко.";
-        } else if (window.userChoice === 'work') {
-            resultText.innerHTML = "Сейчас период затишья перед бурей. Не делайте резких движений, собирайте ресурсы. Скоро появится возможность, которая принесет стабильность.";
-        } else {
-            resultText.innerHTML = "Вам нужно больше времени проводить в тишине. Ваша интуиция сейчас на пике, но вы заглушаете ее чужими советами. Доверьтесь себе.";
-        }
-
-        resultDiv.style.display = 'block';
-    }
-};

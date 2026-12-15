@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ясный взгляд | Иоанна</title>
-    <meta name="description" content="Гадание на игральных и цыганских картах, рунах. Дар передан от прапрабабушки.">
+    <meta name="description" content="Гадание на игральных и цыганских картах, рунах. Дар передан от прапрабабушки. Честный разговор и помощь в сложных ситуациях.">
     
     <!-- Иконка сайта -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23c29b62'>✦</text></svg>">
@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;600;700&family=Forum&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
     
-    <!-- Подключение стилей -->
+    <!-- Стили -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,7 +26,7 @@
             <div class="nav-links">
                 <a href="index.html">Главная</a>
                 <a href="cases.html">Кейсы</a>
-                <a href="quiz.html">Тест</a>
+                <a href="quiz.html">Карта дня</a>
                 <a href="session.html">Как проходит</a>
                 <a href="blog.html">Блог</a>
             </div>
@@ -40,6 +40,7 @@
             <h1>Иоанна</h1>
             <p class="subtitle">Ясный взгляд</p>
             
+            <!-- АУДИО-ПЛЕЕР -->
             <div class="audio-block">
                 <p class="audio-hint">Послушайте мое приветствие</p>
                 <audio controls class="custom-audio">
@@ -50,20 +51,20 @@
 
             <p class="description">
                 Не страшилки, а честный разговор.<br>
-                Гадание на картах и рунах.
+                Гадание на картах и рунах. Помогу увидеть ситуацию со стороны.
             </p>
             <a href="#services" class="btn">Выбрать услугу</a>
         </div>
     </header>
 
-    <!-- Картинка -->
+    <!-- Картинка с картами -->
     <section class="image-banner">
         <div class="container">
-            <img src="cards.jpg" alt="Гадание на картах" class="floating-img">
+            <img src="cards.jpg" alt="Гадание на картах со свечами" class="floating-img">
         </div>
     </section>
 
-    <!-- Обо мне -->
+    <!-- Блок про дар (Наследие) -->
     <section class="about">
         <div class="container">
             <h2 class="section-title">Мой дар — это наследие</h2>
@@ -72,16 +73,18 @@
                     <p><strong>Меня зовут Иоанна</strong> — это мой псевдоним. В старину на Руси так звучало мое настоящее имя Жанна. Я выбрала его, потому что мой дар имеет такие же глубокие корни.</p>
                     <p>Я не училась гаданию по видео в интернете. Мой дар передан мне по женской линии — <strong>от прапрабабушки</strong>.</p>
                     <p>Я работаю с живыми инструментами: <strong>игральными картами, цыганскими картами и рунами</strong>.</p>
-                    <p>Главное в моей работе — это честность. Я помогаю вам увидеть ситуацию со стороны и понять, куда двигаться дальше.</p>
+                    <p><strong>Мой главный принцип:</strong> я не люблю сложные эзотерические «заморочки». Карты не говорят напрямую — они лишь <strong>направляют</strong> и показывают вероятности. Я объясняю всё простым языком.</p>
+                    <p>Помните: желания не исполняются по щелчку пальцев. К ним нужно идти мелкими шагами. Карты могут показать, что цель достижима, и подсказать, где ускориться, а где подождать.</p>
+                    <p><strong>Мы сами куем свою жизнь.</strong> Карты лишь предполагают, а вы сами решаете: идти дальше или свернуть на другой путь. Человек предлагает, а Бог, Вселенная и судьба помогают.</p>
                 </div>
                 <div class="about-quote">
-                    <span>«Всё тайное становится явным»</span>
+                    <span>«Карты не говорят напрямую, они только направляют»</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Инструменты -->
+    <!-- Блок: Живые инструменты -->
     <section class="tools-section">
         <div class="container">
             <h2 class="section-title">Мои живые инструменты</h2>
@@ -111,16 +114,30 @@
         </div>
     </section>
 
-    <!-- Услуги -->
+    <!-- Услуги и Калькулятор -->
     <section class="services" id="services">
         <div class="container">
             <h2 class="section-title">Услуги и стоимость</h2>
+            
             <div class="calculator-box">
-                <p class="calc-subtitle">Отметьте нужные услуги:</p>
-                <label class="calc-label"><input type="checkbox" class="calc-checkbox" value="500"><span>Узнать что чувствует человек <strong>(500 ₽)</strong></span></label>
-                <label class="calc-label"><input type="checkbox" class="calc-checkbox" value="500"><span>Семейное положение <strong>(500 ₽)</strong></span></label>
-                <label class="calc-label"><input type="checkbox" class="calc-checkbox" value="1500"><span>Полный расклад <strong>(1500 ₽)</strong></span></label>
-                <div class="calc-total">Итого: <span id="total-price">0</span> ₽</div>
+                <p class="calc-subtitle">Отметьте нужные услуги, чтобы узнать итоговую стоимость:</p>
+                
+                <label class="calc-label">
+                    <input type="checkbox" class="calc-checkbox" value="500">
+                    <span>Узнать что чувствует человек <strong>(500 ₽)</strong></span>
+                </label>
+                <label class="calc-label">
+                    <input type="checkbox" class="calc-checkbox" value="500">
+                    <span>Семейное положение <strong>(500 ₽)</strong></span>
+                </label>
+                <label class="calc-label">
+                    <input type="checkbox" class="calc-checkbox" value="1500">
+                    <span>Полный расклад на картах и рунах <strong>(1500 ₽)</strong></span>
+                </label>
+
+                <div class="calc-total">
+                    Итого: <span id="total-price">0</span> ₽
+                </div>
             </div>
         </div>
     </section>
@@ -129,6 +146,7 @@
     <section class="card-of-day">
         <div class="container">
             <h2 class="section-title">Послание дня</h2>
+            <p style="text-align: center; margin-bottom: 30px; color: #d1cec6;">Сосредоточьтесь на своем вопросе и вытяните карту.</p>
             <div class="card-area">
                 <div id="card-result" class="card-result"><span class="card-placeholder">✦</span></div>
                 <button id="draw-card-btn" class="btn">Вытянуть карту</button>
@@ -136,27 +154,37 @@
         </div>
     </section>
 
-    <!-- Запросы -->
+    <!-- Запросы клиентов -->
     <section class="reviews">
         <div class="container">
             <h2 class="section-title">С какими запросами ко мне приходят</h2>
             <div class="reviews-grid">
-                <div class="review-card"><p>«Я запуталась в отношениях...»</p><span class="review-author">— Неопределенность</span></div>
-                <div class="review-card"><p>«Чувствую сильную тревогу...»</p><span class="review-author">— Внутренний блок</span></div>
-                <div class="review-card"><p>«Стою перед выбором...»</p><span class="review-author">— Выбор пути</span></div>
+                <div class="review-card">
+                    <p>«Что меня ждет на этой неделе / в этом месяце? Хочу понимать, куда двигаться»</p>
+                    <span class="review-author">— Ситуация: планирование</span>
+                </div>
+                <div class="review-card">
+                    <p>«Я запуталась в отношениях. Не понимаю, что чувствует партнер и есть ли у нас будущее...»</p>
+                    <span class="review-author">— Ситуация: неопределенность</span>
+                </div>
+                <div class="review-card">
+                    <p>«Чувствую сильную тревогу, но не могу понять ее причину. Кажется, что я стою на месте...»</p>
+                    <span class="review-author">— Ситуация: внутренний блок</span>
+                </div>
             </div>
+            <p class="reviews-note">Если вы узнали себя в одной из этих ситуаций — напишите мне. Мы во всем разберемся. <br><em>(Здесь скоро появятся реальные истории моих клиентов)</em></p>
         </div>
     </section>
 
-    <!-- Как проходит -->
+    <!-- Как проходит запись -->
     <section class="how-booking">
         <div class="container">
             <h2 class="section-title">Как проходит запись</h2>
             <div class="steps">
-                <div class="step"><div class="step-number">1</div><p>Заявка через форму</p></div>
-                <div class="step"><div class="step-number">2</div><p>Ответ в течение 24 часов</p></div>
-                <div class="step"><div class="step-number">3</div><p>Согласуем время</p></div>
-                <div class="step"><div class="step-number">4</div><p>Внесение оплаты</p></div>
+                <div class="step"><div class="step-number">1</div><p>Вы оставляете заявку через форму</p></div>
+                <div class="step"><div class="step-number">2</div><p>Я отвечаю на почту в течение 24 часов</p></div>
+                <div class="step"><div class="step-number">3</div><p>Согласуем время и формат</p></div>
+                <div class="step"><div class="step-number">4</div><p>После подтверждения вы вносите оплату</p></div>
             </div>
         </div>
     </section>
@@ -165,74 +193,399 @@
     <section class="faq">
         <div class="container">
             <h2 class="section-title">Частые вопросы</h2>
+
+            <div class="faq-item">
+                <button class="faq-question">Карты решают мою судьбу за меня? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>Нет. Мы сами куем свою жизнь. Карты лишь предполагают развитие событий, а вы сами решаете: идти дальше или свернуть на другой путь.</p>
+                    <p>Человек предлагает, а Бог, Вселенная и судьба помогают. Карты — это лишь инструмент для размышления, а не приговор.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">Если карты показывают, что желание исполнится, когда это произойдет? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>Желания не исполняются по щелчку пальцев. Карты показывают, что цель достижима, но к ней нужно идти мелкими шагами.</p>
+                    <p>У кого-то это займет месяц, у кого-то полгода, год или даже пять лет. Всё зависит от масштаба самого желания и ваших действий. Карты лишь показывают путь и подсказывают, где ускориться, а где подождать.</p>
+                </div>
+            </div>
+
             <div class="faq-item">
                 <button class="faq-question">А вы не накаркаете? <span>+</span></button>
-                <div class="faq-answer"><p>Я не предсказываю фатальных исходов. Карты лишь подсвечивают причины.</p></div>
+                <div class="faq-answer"><p>Я не предсказываю фатальных исходов и не пугаю. Карты лишь подсвечивают скрытые причины и показывают вероятности. Решение всегда за вами.</p></div>
             </div>
+            
             <div class="faq-item">
                 <button class="faq-question">Это конфиденциально? <span>+</span></button>
-                <div class="faq-answer"><p>Абсолютно. Всё останется между нами.</p></div>
+                <div class="faq-answer"><p>Абсолютно. Всё, что вы расскажете на сессии, останется между нами.</p></div>
             </div>
         </div>
     </section>
 
-    <!-- Форма -->
+    <!-- Форма записи и Контакты -->
     <footer id="contact" class="footer-section">
         <div class="container">
             <h2 class="section-title">Напишите мне</h2>
+            <p class="footer-text">Задайте свой вопрос или запишитесь на расклад. Конфиденциальность гарантирую.</p>
+            
             <form id="contact-form" action="https://formspree.io/f/mljbdaeb" method="POST" class="contact-form">
                 <input type="text" name="Имя" placeholder="Ваше имя" required>
-                <input type="email" name="Почта" placeholder="Ваш Email" required>
-                <input type="tel" name="Телефон" placeholder="Телефон (необязательно)">
-                <textarea name="Вопрос" rows="4" placeholder="Опишите ситуацию..." required></textarea>
+                <input type="email" name="Почта для ответа" placeholder="Ваш Email (для ответа)" required>
+                <input type="tel" name="Телефон" placeholder="Телефон (если удобнее в мессенджер)">
+                <textarea name="Вопрос клиента" rows="4" placeholder="Коротко опишите, с чем хотите разобраться." required></textarea>
+                
                 <label class="checkbox-label">
-                    <input type="checkbox" name="Согласие" required>
-                    <span>Согласен(на) на обработку данных.</span>
+                    <input type="checkbox" name="Согласие на обработку" required>
+                    <span>Согласен(на) на обработку персональных данных.</span>
                 </label>
+
                 <button type="submit" class="btn">Отправить заявку</button>
+                <p class="form-hint">Отвечу на указанную почту в течение 24 часов. Если письма нет — проверьте «Спам».</p>
             </form>
 
             <div class="divider">Или напишите напрямую:</div>
+            
             <div class="contact-buttons">
                 <button onclick="navigator.clipboard.writeText('@Zhanetka777'); alert('Ник @Zhanetka777 скопирован!');" class="btn-contact tg" style="border: none; cursor: pointer; width: 100%; max-width: 300px;">Скопировать ник в Telegram</button>
             </div>
+
             <p style="margin-top: 20px; font-size: 0.9rem; color: #a8a5a0; text-align: center;">
-                Ник: <span id="copy-nick" style="color: #c29b62; font-weight: bold; cursor: pointer; text-decoration: underline;">@Zhanetka777</span>
+                Мой ник в Telegram: <br>
+                <span id="copy-nick" style="color: #c29b62; font-weight: bold; font-size: 1.1rem; cursor: pointer; text-decoration: underline; display: inline-block; margin-top: 5px;">
+                    @Zhanetka777
+                </span>
             </p>
             
+            <!-- ДИСКЛЕЙМЕР -->
             <div class="legal-disclaimer">
-                <p><strong>18+:</strong> Услуги для лиц старше 18 лет.</p>
-                <p><strong>Ответственность:</strong> Вы принимаете решения самостоятельно.</p>
-                <p><strong>Оплата:</strong> Предоплата не подлежит возврату после консультации.</p>
+                <p><strong>Важное уведомление (18+):</strong> Сайт и предоставляемые услуги предназначены для лиц старше 18 лет.</p>
+                <p><strong>Характер услуг:</strong> Вы принимаете решения самостоятельно, и ответственность за них лежит на вас. Моя работа заключается исключительно в раскладывании карт (или рун) и разъяснении их значений.</p>
+                <p><strong>Оплата и возврат:</strong> Оплата является предоплатой за консультацию и не подлежит возврату после её проведения.</p>
             </div>
+
             <p class="copyright">© Иоанна. Ясный взгляд.</p>
         </div>
     </footer>
 
-    <!-- ВСПЛЫВАЮЩИЕ ОКНА (СКРЫТЫ ПО УМОЛЧАНИЮ) -->
-    
-    <!-- Окно успеха -->
+    <!-- ВСПЛЫВАЮЩИЕ ОКНА -->
     <div id="custom-modal" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-ornament">✦</div>
             <h3>Заявка отправлена!</h3>
-            <p>Я свяжусь с вами по указанной почте в ближайшее время.</p>
+            <p>Спасибо за доверие. Я свяжусь с вами по указанной почте в ближайшее время.</p>
             <button id="close-modal" class="btn">Хорошо</button>
         </div>
     </div>
 
-    <!-- Окно защиты -->
     <div id="secret-message" class="secret-modal">
         <div class="secret-modal-content">
-            <h3>Защита прав</h3>
-            <p>Проект Жанны Шаламовой.<br>Если вы видите это не у Жанны, сайт украден.</p>
+            <h3>Защита авторских прав</h3>
+            <p>Проект Жанны Шаламовой.<br>Если вы видите это не у Жанны, значит, сайт украден.</p>
             <button id="close-secret">Закрыть</button>
         </div>
     </div>
 
-    <!-- Плавающая кнопка -->
-    <button id="floating-copy-btn" class="floating-btn" title="Скопировать ник">
-        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.94z"/></svg>
+    <!-- Плавающая кнопка копирования ника -->
+    <button id="floating-copy-btn" class="floating-btn" title="Скопировать ник в Telegram">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+            <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.94z"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ясный взгляд | Иоанна</title>
+    <meta name="description" content="Гадание на игральных и цыганских картах, рунах. Дар передан от прапрабабушки. Честный разговор и помощь в сложных ситуациях.">
+    
+    <!-- Иконка сайта -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23c29b62'>✦</text></svg>">
+
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;600;700&family=Forum&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Верхнее меню -->
+    <nav class="top-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo" id="secret-logo">Иоанна</a>
+            <div class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="cases.html">Кейсы</a>
+                <a href="quiz.html">Карта дня</a>
+                <a href="session.html">Как проходит</a>
+                <a href="blog.html">Блог</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный экран -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="ornament">✦ ✦ ✦</div>
+            <h1>Иоанна</h1>
+            <p class="subtitle">Ясный взгляд</p>
+            
+            <!-- АУДИО-ПЛЕЕР -->
+            <div class="audio-block">
+                <p class="audio-hint">Послушайте мое приветствие</p>
+                <audio controls class="custom-audio">
+                    <source src="audio.mp3" type="audio/mpeg">
+                    Ваш браузер не поддерживает аудио.
+                </audio>
+            </div>
+
+            <p class="description">
+                Не страшилки, а честный разговор.<br>
+                Гадание на картах и рунах. Помогу увидеть ситуацию со стороны.
+            </p>
+            <a href="#services" class="btn">Выбрать услугу</a>
+        </div>
+    </header>
+
+    <!-- Картинка с картами -->
+    <section class="image-banner">
+        <div class="container">
+            <img src="cards.jpg" alt="Гадание на картах со свечами" class="floating-img">
+        </div>
+    </section>
+
+    <!-- Блок про дар (Наследие) -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title">Мой дар — это наследие</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p><strong>Меня зовут Иоанна</strong> — это мой псевдоним. В старину на Руси так звучало мое настоящее имя Жанна. Я выбрала его, потому что мой дар имеет такие же глубокие корни.</p>
+                    <p>Я не училась гаданию по видео в интернете. Мой дар передан мне по женской линии — <strong>от прапрабабушки</strong>.</p>
+                    <p>Я работаю с живыми инструментами: <strong>игральными картами, цыганскими картами и рунами</strong>.</p>
+                    <p><strong>Мой главный принцип:</strong> я не люблю сложные эзотерические «заморочки». Карты не говорят напрямую — они лишь <strong>направляют</strong> и показывают вероятности. Я объясняю всё простым языком.</p>
+                    <p>Помните: желания не исполняются по щелчку пальцев. К ним нужно идти мелкими шагами. Карты могут показать, что цель достижима, и подсказать, где ускориться, а где подождать.</p>
+                    <p><strong>Мы сами куем свою жизнь.</strong> Карты лишь предполагают, а вы сами решаете: идти дальше или свернуть на другой путь. Человек предлагает, а Бог, Вселенная и судьба помогают.</p>
+                </div>
+                <div class="about-quote">
+                    <span>«Карты не говорят напрямую, они только направляют»</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок: Живые инструменты -->
+    <section class="tools-section">
+        <div class="container">
+            <h2 class="section-title">Мои живые инструменты</h2>
+            <p class="tools-desc">
+                Я работаю только с живыми инструментами, которые несут народную силу и мудрость. 
+                Игральные и цыганские карты, а также руны — это не просто картинки, это ключи к вашему подсознанию.
+            </p>
+            
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <img src="tools-playing.jpg" alt="Игральные карты">
+                    <div class="tool-overlay"><h3>Игральные карты</h3><p>Классика русской магии</p></div>
+                </div>
+                <div class="tool-card">
+                    <img src="tools-cards.jpg" alt="Цыганские карты">
+                    <div class="tool-overlay"><h3>Цыганские карты</h3><p>Глубокий анализ ситуаций</p></div>
+                </div>
+                <div class="tool-card">
+                    <img src="tools-oracle.jpg" alt="Карты Оракула">
+                    <div class="tool-overlay"><h3>Карты Оракула</h3><p>Быстрые ответы на вопросы</p></div>
+                </div>
+                <div class="tool-card">
+                    <img src="tools-runes.jpg" alt="Руны">
+                    <div class="tool-overlay"><h3>Руны</h3><p>Скандинавская мудрость</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги и Калькулятор -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Услуги и стоимость</h2>
+            
+            <div class="calculator-box">
+                <p class="calc-subtitle">Отметьте нужные услуги, чтобы узнать итоговую стоимость:</p>
+                
+                <label class="calc-label">
+                    <input type="checkbox" class="calc-checkbox" value="500">
+                    <span>Узнать что чувствует человек <strong>(500 ₽)</strong></span>
+                </label>
+                <label class="calc-label">
+                    <input type="checkbox" class="calc-checkbox" value="500">
+                    <span>Семейное положение <strong>(500 ₽)</strong></span>
+                </label>
+                <label class="calc-label">
+                    <input type="checkbox" class="calc-checkbox" value="1500">
+                    <span>Полный расклад на картах и рунах <strong>(1500 ₽)</strong></span>
+                </label>
+
+                <div class="calc-total">
+                    Итого: <span id="total-price">0</span> ₽
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Карта дня -->
+    <section class="card-of-day">
+        <div class="container">
+            <h2 class="section-title">Послание дня</h2>
+            <p style="text-align: center; margin-bottom: 30px; color: #d1cec6;">Сосредоточьтесь на своем вопросе и вытяните карту.</p>
+            <div class="card-area">
+                <div id="card-result" class="card-result"><span class="card-placeholder">✦</span></div>
+                <button id="draw-card-btn" class="btn">Вытянуть карту</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Запросы клиентов -->
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">С какими запросами ко мне приходят</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p>«Что меня ждет на этой неделе / в этом месяце? Хочу понимать, куда двигаться»</p>
+                    <span class="review-author">— Ситуация: планирование</span>
+                </div>
+                <div class="review-card">
+                    <p>«Я запуталась в отношениях. Не понимаю, что чувствует партнер и есть ли у нас будущее...»</p>
+                    <span class="review-author">— Ситуация: неопределенность</span>
+                </div>
+                <div class="review-card">
+                    <p>«Чувствую сильную тревогу, но не могу понять ее причину. Кажется, что я стою на месте...»</p>
+                    <span class="review-author">— Ситуация: внутренний блок</span>
+                </div>
+            </div>
+            <p class="reviews-note">Если вы узнали себя в одной из этих ситуаций — напишите мне. Мы во всем разберемся. <br><em>(Здесь скоро появятся реальные истории моих клиентов)</em></p>
+        </div>
+    </section>
+
+    <!-- Как проходит запись -->
+    <section class="how-booking">
+        <div class="container">
+            <h2 class="section-title">Как проходит запись</h2>
+            <div class="steps">
+                <div class="step"><div class="step-number">1</div><p>Вы оставляете заявку через форму</p></div>
+                <div class="step"><div class="step-number">2</div><p>Я отвечаю на почту в течение 24 часов</p></div>
+                <div class="step"><div class="step-number">3</div><p>Согласуем время и формат</p></div>
+                <div class="step"><div class="step-number">4</div><p>После подтверждения вы вносите оплату</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Частые вопросы</h2>
+
+            <div class="faq-item">
+                <button class="faq-question">Карты решают мою судьбу за меня? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>Нет. Мы сами куем свою жизнь. Карты лишь предполагают развитие событий, а вы сами решаете: идти дальше или свернуть на другой путь.</p>
+                    <p>Человек предлагает, а Бог, Вселенная и судьба помогают. Карты — это лишь инструмент для размышления, а не приговор.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">Если карты показывают, что желание исполнится, когда это произойдет? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>Желания не исполняются по щелчку пальцев. Карты показывают, что цель достижима, но к ней нужно идти мелкими шагами.</p>
+                    <p>У кого-то это займет месяц, у кого-то полгода, год или даже пять лет. Всё зависит от масштаба самого желания и ваших действий. Карты лишь показывают путь и подсказывают, где ускориться, а где подождать.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">А вы не накаркаете? <span>+</span></button>
+                <div class="faq-answer"><p>Я не предсказываю фатальных исходов и не пугаю. Карты лишь подсвечивают скрытые причины и показывают вероятности. Решение всегда за вами.</p></div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">Это конфиденциально? <span>+</span></button>
+                <div class="faq-answer"><p>Абсолютно. Всё, что вы расскажете на сессии, останется между нами.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма записи и Контакты -->
+    <footer id="contact" class="footer-section">
+        <div class="container">
+            <h2 class="section-title">Напишите мне</h2>
+            <p class="footer-text">Задайте свой вопрос или запишитесь на расклад. Конфиденциальность гарантирую.</p>
+            
+            <form id="contact-form" action="https://formspree.io/f/mljbdaeb" method="POST" class="contact-form">
+                <input type="text" name="Имя" placeholder="Ваше имя" required>
+                <input type="email" name="Почта для ответа" placeholder="Ваш Email (для ответа)" required>
+                <input type="tel" name="Телефон" placeholder="Телефон (если удобнее в мессенджер)">
+                <textarea name="Вопрос клиента" rows="4" placeholder="Коротко опишите, с чем хотите разобраться." required></textarea>
+                
+                <label class="checkbox-label">
+                    <input type="checkbox" name="Согласие на обработку" required>
+                    <span>Согласен(на) на обработку персональных данных.</span>
+                </label>
+
+                <button type="submit" class="btn">Отправить заявку</button>
+                <p class="form-hint">Отвечу на указанную почту в течение 24 часов. Если письма нет — проверьте «Спам».</p>
+            </form>
+
+            <div class="divider">Или напишите напрямую:</div>
+            
+            <div class="contact-buttons">
+                <button onclick="navigator.clipboard.writeText('@Zhanetka777'); alert('Ник @Zhanetka777 скопирован!');" class="btn-contact tg" style="border: none; cursor: pointer; width: 100%; max-width: 300px;">Скопировать ник в Telegram</button>
+            </div>
+
+            <p style="margin-top: 20px; font-size: 0.9rem; color: #a8a5a0; text-align: center;">
+                Мой ник в Telegram: <br>
+                <span id="copy-nick" style="color: #c29b62; font-weight: bold; font-size: 1.1rem; cursor: pointer; text-decoration: underline; display: inline-block; margin-top: 5px;">
+                    @Zhanetka777
+                </span>
+            </p>
+            
+            <!-- ДИСКЛЕЙМЕР -->
+            <div class="legal-disclaimer">
+                <p><strong>Важное уведомление (18+):</strong> Сайт и предоставляемые услуги предназначены для лиц старше 18 лет.</p>
+                <p><strong>Характер услуг:</strong> Вы принимаете решения самостоятельно, и ответственность за них лежит на вас. Моя работа заключается исключительно в раскладывании карт (или рун) и разъяснении их значений.</p>
+                <p><strong>Оплата и возврат:</strong> Оплата является предоплатой за консультацию и не подлежит возврату после её проведения.</p>
+            </div>
+
+            <p class="copyright">© Иоанна. Ясный взгляд.</p>
+        </div>
+    </footer>
+
+    <!-- ВСПЛЫВАЮЩИЕ ОКНА -->
+    <div id="custom-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-ornament">✦</div>
+            <h3>Заявка отправлена!</h3>
+            <p>Спасибо за доверие. Я свяжусь с вами по указанной почте в ближайшее время.</p>
+            <button id="close-modal" class="btn">Хорошо</button>
+        </div>
+    </div>
+
+    <div id="secret-message" class="secret-modal">
+        <div class="secret-modal-content">
+            <h3>Защита авторских прав</h3>
+            <p>Проект Жанны Шаламовой.<br>Если вы видите это не у Жанны, значит, сайт украден.</p>
+            <button id="close-secret">Закрыть</button>
+        </div>
+    </div>
+
+    <!-- Плавающая кнопка копирования ника -->
+    <button id="floating-copy-btn" class="floating-btn" title="Скопировать ник в Telegram">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+            <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.94z"/>
+        </svg>
     </button>
 
     <script src="script.js"></script>
